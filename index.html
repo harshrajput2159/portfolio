@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh rajput | Portfolio</title>
+  <style>
+    :root {
+      --bg:#040404; 
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image:url(background.jpg.jpeg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    header {
+      max-width: 1000px;
+      margin: auto;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 24px;
+    }
+
+    .hero { padding: 70px 0; }
+
+    .tag { color: var(--accent); font-weight: bold; }
+
+    h1 {
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      line-height: 1.1;
+      margin: 12px 0;
+    }
+
+    h2 { margin-top: 0; }
+
+    .muted { color: var(--muted); }
+
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #081020;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    section { margin: 55px 0; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid #26314d;
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    footer {
+      max-width: 1000px;
+      margin: auto;
+      padding: 24px;
+      color: var(--muted);
+      border-top: 1px solid #26314d;
+    }
+
+    @media (max-width: 520px) {
+      header { align-items: flex-start; gap: 12px; flex-direction: column; }
+      nav a { margin: 0 14px 0 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Harsh Rajput</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>      
+      
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">Hello, I'm</p>
+      <h1>Harsh Rajput</h1>
+      <p class="muted">A student and aspiring web developer who enjoys bu.</p>
+      <a class="button" href="#projects">See my work</a>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p class="muted">
+        i am harsh rajput, a second year student in artificial intelligence and data science.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <h3>python</h3>
+          <p class="muted">Describe what you made and what you learned.</p>
+        </article>
+        <article class="card">
+          <h3>html</h3>
+          <p class="muted">Add another project, website, or school project.</p>
+        </article>
+        <article class="card">
+          <h3>c++</h3>
+          <p class="muted">Include a link or a short description of your work.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>8233727024</h2>
+      <p class="muted">You can reach me at <a href="mailto:you@example.com">harshrajput2159@gmail.com</a>.</p>
+    </section>
+
+ 
+  </main>
+
+  <footer>© 2026 harsh rajput</footer>
+</body>
+</html>
