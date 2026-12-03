@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://www.linkedin.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for("static", filename="style.css") }}">
 </head>
 <body>
     <main class="app-shell">
@@ -87,10 +87,10 @@
                     </div>
                     <div class="gallery-grid">
                         <a class="gallery-image" href="{{ url_for('static', filename='photo1.jpeg') }}" target="_blank" rel="noreferrer">
-                            <img src="{{ url_for('static', filename='photo1.jpeg') }}" alt="harshsitting in a boat beside a lake" loading="lazy">
+                            <img src="{{ url_for('static', filename='photo1.jpeg') }}" alt="In park" loading="lazy">
                         </a>
                         <a class="gallery-image" href="{{ url_for('static', filename='photo2.jpeg') }}" target="_blank" rel="noreferrer">
-                            <img src="{{ url_for('static', filename='photo2.jpeg') }}" alt="harsh taking a mirror selfie" loading="lazy">
+                            <img src="{{ url_for('static', filename='photo2.jpeg') }}" alt="lack view" loading="lazy">
                         </a>
                     </div>
                 </section>
@@ -104,7 +104,7 @@
                         <input name="name" placeholder="Your name" required>
                         <input name="email" type="email" placeholder="Your email" required>
                         <textarea name="message" placeholder="Tell me about your project" required></textarea>
-                        <button type="submit">Send message <span>↗️</span></button>
+                        <button type="submit">Send message <span>↗</span></button>
                     </form>
                 </div>
             </div>
